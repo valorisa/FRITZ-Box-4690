@@ -1,0 +1,10 @@
+# Sauvegardes locales
+*.bak
+*.bak-*
+
+# Fichiers temporaires
+*~
+
+# Fichiers système
+.DS_Store
+Thumbs.db
